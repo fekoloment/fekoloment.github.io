@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>88影視_在线影视观看指南_高清影视资源解析</title>
+<meta name="description" content="88影視提供高清影视资源解析、在线观影指南与热门剧集盘点，涵盖电影、电视剧、纪录片与综艺，助你快速找到想看的作品。">
+<meta name="keywords" content="88影視,在线影视,高清影视资源,影视观看指南,热门剧集,电影推荐">
+<meta name="theme-color" content="#12203a">
+<link rel="canonical" href="https://www.88yingshi.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="88影視_在线影视观看指南_高清影视资源解析">
+<meta property="og:description" content="88影視提供高清影视资源解析、在线观影指南与热门剧集盘点，涵盖电影、电视剧、纪录片与综艺。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "88影視",
+  "alternateName": "88影視在线影视指南",
+  "url": "https://www.88yingshi.example/",
+  "description": "88影視提供高清影视资源解析、在线观影指南与热门剧集盘点。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.88yingshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "88影視",
+  "url": "https://www.88yingshi.example/",
+  "foundingDate": "2019-06-01",
+  "areaServed": "中国大陆",
+  "description": "专注于影视资源解析与观影指南的内容品牌。"
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6df6;
+    --brand-deep:#16337a;
+    --brand-soft:#eaf1ff;
+    --accent:#f0a04b;
+    --ink:#131b2c;
+    --ink-2:#41506b;
+    --ink-3:#6b7a94;
+    --line:#dfe5ef;
+    --bg:#f7f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(19,27,44,.08);
+    --shadow-sm:0 3px 12px rgba(19,27,44,.06);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.9rem);}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.28rem);}
+  p{margin:0 0 1.1em;}
+
+  /* ---------- 顶部导航 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);
+  }
+  .logo-mark{
+    width:36px;height:36px;flex:0 0 36px;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand),var(--brand-deep));
+    color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  }
+  .nav-toggle{
+    display:none;width:44px;height:44px;border:1px solid var(--line);
+    background:var(--card);border-radius:12px;cursor:pointer;position:relative;
+  }
+  .nav-toggle span,.nav-toggle span::before,.nav-toggle span::after{
+    position:absolute;left:50%;transform:translateX(-50%);
+    width:18px;height:2px;background:var(--ink-2);border-radius:2px;content:"";
+  }
+  .nav-toggle span{top:50%;margin-top:-1px;}
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+  .nav-list{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+  .nav-list a{
+    display:block;padding:.5rem .8rem;border-radius:10px;
+    font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+  }
+  .nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav-list a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 82% -10%,rgba(47,109,246,.35),transparent 60%),
+      linear-gradient(160deg,#0f1b34 0%,#16337a 55%,#1d479b 100%);
+    color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -60% -10%;height:min(38%,260px);
+    background:radial-gradient(closest-side,rgba(240,160,75,.35),transparent);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+  .hero h1{color:#fff;margin-bottom:.5em;}
+  .hero h1 em{font-style:normal;color:#ffd79a;}
+  .hero-lead{color:rgba(255,255,255,.86);font-size:clamp(1rem,1.5vw,1.12rem);max-width:46ch;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.78rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn:focus-visible{outline:2px solid #ffd79a;outline-offset:3px;}
+  .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.18);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.24);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+  .hero-panel{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+    border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+    display:grid;grid-template-columns:1fr 1fr;gap:.7rem;
+  }
+  .hero-panel img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);}
+  .hero-stats div{min-width:88px;}
+  .hero-stats strong{display:block;font-size:1.5rem;color:#ffd79a;}
+  .hero-stats span{font-size:.85rem;color:rgba(255,255,255,.75);}
+
+  /* ---------- 通用区块 ---------- */
+  section{padding:clamp(2.2rem,5.5vw,4rem) 0;}
+  .sec-head{max-width:62ch;margin-bottom:1.8rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--brand);font-weight:700;margin-bottom:.5rem;
+  }
+  .sec-head p{color:var(--ink-2);}
+  .band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* ---------- 筛选 + 卡片 ---------- */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.4rem;
+  }
+  .search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+  .search-box input{
+    flex:1;padding:.68rem .95rem;border:1px solid var(--line);border-radius:12px;
+    font-size:.95rem;background:var(--card);color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0;}
+  .chip{
+    padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink-2);font-size:.87rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.15rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);
+    display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d3f5;}
+  .card-media{position:relative;overflow:hidden;background:var(--brand-soft);}
+  .card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .card-media img{transform:scale(1.06);}
+  .tag{
+    position:absolute;top:.65rem;left:.65rem;
+    background:rgba(15,27,52,.82);color:#fff;font-size:.74rem;
+    padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.35em;font-size:1.08rem;}
+  .card-meta{font-size:.83rem;color:var(--ink-3);margin-bottom:.6em;}
+  .card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9em;}
+  .card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;}
+  .act{
+    display:inline-flex;align-items:center;gap:.35rem;
+    padding:.4rem .75rem;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink-2);font-size:.84rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s,transform .18s;
+  }
+  .act:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#bfd2f8;}
+  .act:active{transform:scale(.96);}
+  .act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  .act.is-on{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .act.is-on svg{fill:currentColor;}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);display:none;
+  }
+  .empty.show{display:block;}
+
+  /* ---------- 解析列表 ---------- */
+  .analysis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.15rem;}
+  .analysis article{
+    background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:14px;padding:1.2rem 1.25rem;box-shadow:var(--shadow-sm);
+  }
+  .analysis h3{margin-bottom:.4em;}
+  .analysis p:last-child{margin-bottom:0;color:var(--ink-2);font-size:.93rem;}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.7rem;}
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq summary{
+    cursor:pointer;padding:1rem 1.15rem;font-weight:600;font-size:1rem;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    list-style:none;color:var(--ink);
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand);flex:0 0 auto;transition:transform .2s;
+  }
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq summary:hover{color:var(--brand-deep);}
+  .faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:-3px;}
+  .faq .answer{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem;}
+
+  /* ---------- 时段表 ---------- */
+  .schedule{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+  .slot{
+    background:linear-gradient(160deg,#f3f7ff,#ffffff);
+    border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  }
+  .slot time{display:inline-block;font-weight:700;color:var(--brand);
+    background:var(--brand-soft);border-radius:8px;padding:.15rem .55rem;font-size:.85rem;margin-bottom:.6em;}
+  .slot h3{font-size:1rem;margin-bottom:.3em;}
+  .slot p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+  /* ---------- 数据条 ---------- */
+  .meter-list{display:grid;gap:.9rem;}
+  .meter{border-top:1px solid var(--line);padding-top:.9rem;}
+  .meter-row{display:flex;justify-content:space-between;font-size:.92rem;color:var(--ink-2);margin-bottom:.4rem;}
+  .meter-row strong{color:var(--ink);}
+  .bar{height:8px;border-radius:999px;background:#e8eefb;overflow:hidden;}
+  .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),#6f9bff);}
+
+  /* ---------- CTA ---------- */
+  .cta-box{
+    background:linear-gradient(150deg,#16337a,#2453b5 70%,#2f6df6);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .cta-box h2{color:#fff;}
+  .cta-box p{color:rgba(255,255,255,.85);margin-bottom:0;}
+  .cta-box .btn-primary{background:#ffd79a;color:#16337a;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end;}
+
+  /* ---------- 页脚 ---------- */
+  .site-footer{background:#0f1b34;color:rgba(255,255,255,.72);padding:2.6rem 0 1.6rem;margin-top:0;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+  .site-footer a:hover,.site-footer a:focus-visible{color:#ffd79a;}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;
+  }
+
+  /* ---------- 浮动元素 ---------- */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:var(--card);color:var(--brand-deep);cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+    font-size:1.1rem;display:grid;place-items:center;
+  }
+  .to-top.show{opacity:1;visibility:visible;}
+  .to-top:hover{transform:translateY(-3px);}
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+    background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+    font-size:.9rem;z-index:70;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-panel{max-width:420px;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta-box{grid-template-columns:1fr;}
+    .cta-actions{justify-content:flex-start;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    .nav-list{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:var(--card);border-bottom:1px solid var(--line);
+      padding:.4rem 4vw 1rem;box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;opacity:0;transition:max-height .3s ease,opacity .25s ease,padding .25s ease;
+    }
+    .nav-list.open{max-height:340px;opacity:1;}
+    .nav-list a{padding:.75rem .8rem;border-radius:8px;}
+    section{padding:2rem 0;}
+    .footer-grid{grid-template-columns:1fr;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search-box{max-width:none;}
+  }
+  @media (max-width:480px){
+    .hero-stats{gap:1rem;}
+    .hero-panel{grid-template-columns:1fr 1fr;}
+    .grid{grid-template-columns:1fr;}
+    .btn{width:100%;}
+    .hero-cta .btn{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="88影視 回到顶部">
+      <span class="logo-mark" aria-hidden="true">88</span>
+      <span>88影視</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#resources">资源盘点</a></li>
+        <li><a href="#analysis">观影解析</a></li>
+        <li><a href="#schedule">时段推荐</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker" style="color:#ffd79a;font-size:.8rem;letter-spacing:.16em;font-weight:700;">88影視 · 影视资源解析</span>
+        <h1 id="hero-title">88影視，让每一次<em>在线观影</em>都更高效</h1>
+        <p class="hero-lead">88影視以片单梳理与清晰度筛选为核心，聚合电影、剧集、纪录片与综艺的高清影视资源解析内容，帮你在有限时间里选到真正想看的作品。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">浏览本周资源</a>
+          <a class="btn btn-ghost" href="#analysis">查看观影解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>已整理片目</span></div>
+          <div><strong>46</strong><span>题材分类</span></div>
+          <div><strong>7×24</strong><span>更新维护</span></div>
+        </div>
+      </div>
+      <div class="hero-panel" role="img" aria-label="88影視精选影视海报拼贴">
+        <img src="https://picsum.photos/seed/ys88a/420/560" alt="88影視推荐的高清院线电影海报拼贴" loading="eager" width="420" height="560">
+        <img src="https://picsum.photos/seed/ys88b/420/560" alt="88影視精选都市剧集封面展示" loading="lazy" width="420" height="560">
+        <img src="https://picsum.photos/seed/ys88c/420/560" alt="88影視纪录片频道画面合集" loading="lazy" width="420" height="560">
+        <img src="https://picsum.photos/seed/ys88d/420/560" alt="88影視综艺节目现场剧照合集" loading="lazy" width="420" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resources</span>
+        <h2 id="res-title">本周高清影视资源盘点</h2>
+        <p>88影視按题材整理了近期值得关注的在线影视内容，涵盖院线新片、热播剧集、高分纪录片与当季综艺。每一条都标注了画质规格、更新节奏与适看场景，便于快速判断。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或题材，如：悬疑、纪录片" aria-label="搜索影视资源">
+        </div>
+        <ul class="chips" id="chipGroup" aria-label="题材筛选">
+          <li><button class="chip" data-filter="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-filter="movie" aria-pressed="false">电影</button></li>
+          <li><button class="chip" data-filter="series" aria-pressed="false">剧集</button></li>
+          <li><button class="chip" data-filter="doc" aria-pressed="false">纪录片</button></li>
+          <li><button class="chip" data-filter="show" aria-pressed="false">综艺</button></li>
+        </ul>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="movie" data-title="雾港回声">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysmovie1/640/400" alt="88影視推荐的悬疑电影《雾港回声》剧照" loading="lazy" width="640" height="400">
+            <span class="tag">电影 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <p class="card-meta">2026 · 128分钟 · 4K HDR</p>
+            <p>港口小城的旧案重启，三段交叉叙事层层推进，适合喜欢慢烧推理的观众。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">326</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-title="长街灯火">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysser1/640/400" alt="88影視解说的都市剧集《长街灯火》群像海报" loading="lazy" width="640" height="400">
+            <span class="tag">剧集 · 都市</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p class="card-meta">2026 · 40集 · 1080P</p>
+            <p>老城改造背景下的三代人故事，生活细节扎实，适合通勤时段连续追看。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">512</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="冰川笔记">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysdoc1/640/400" alt="88影視纪录片《冰川笔记》航拍冰原画面" loading="lazy" width="640" height="400">
+            <span class="tag">纪录片 · 自然</span>
+          </div>
+          <div class="card-body">
+            <h3>冰川笔记</h3>
+            <p class="card-meta">2026 · 6集 · 4K</p>
+            <p>跟拍科考队一整季的观测记录，画面克制，适合作为大屏观影首选。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">277</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-title="声光实验室">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysshow1/640/400" alt="88影視综艺《声光实验室》舞台录制现场" loading="lazy" width="640" height="400">
+            <span class="tag">综艺 · 音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>声光实验室</h3>
+            <p class="card-meta">2026 · 12期 · 1080P</p>
+            <p>以编曲实验为主题的竞技综艺，每期设定不同声场挑战，节奏轻快。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">431</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="铁轨之上">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysmovie2/640/400" alt="88影視动作电影《铁轨之上》车厢追逐镜头" loading="lazy" width="640" height="400">
+            <span class="tag">电影 · 动作</span>
+          </div>
+          <div class="card-body">
+            <h3>铁轨之上</h3>
+            <p class="card-meta">2025 · 112分钟 · 4K</p>
+            <p>横跨三个时区的列车追逐线，实拍调度出色，适合周末放松时观看。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">389</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series" data-title="古籍修护人">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysser2/640/400" alt="88影視年代剧集《古籍修护人》修复台工作场景" loading="lazy" width="640" height="400">
+            <span class="tag">剧集 · 年代</span>
+          </div>
+          <div class="card-body">
+            <h3>古籍修护人</h3>
+            <p class="card-meta">2026 · 32集 · 1080P</p>
+            <p>以文物修复行业为背景的群像剧，专业细节考究，适合慢节奏观众。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">298</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="城市夜行">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysdoc2/640/400" alt="88影視人文纪录片《城市夜行》夜景街头画面" loading="lazy" width="640" height="400">
+            <span class="tag">纪录片 · 人文</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜行</h3>
+            <p class="card-meta">2026 · 5集 · 4K</p>
+            <p>记录五座城市的夜间职业者，镜头语言细腻，适合深夜观看。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">243</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="show" data-title="三餐四季厨房">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/ysshow2/640/400" alt="88影視生活综艺《三餐四季厨房》料理制作过程" loading="lazy" width="640" height="400">
+            <span class="tag">综艺 · 生活</span>
+          </div>
+          <div class="card-body">
+            <h3>三餐四季厨房</h3>
+            <p class="card-meta">2026 · 20期 · 1080P</p>
+            <p>把季节性食材与地方风味放进同一张餐桌，轻松治愈，适合全家一起看。</p>
+            <div class="card-foot">
+              <button class="act like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-num">356</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="fav-txt">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有找到与当前关键词匹配的资源，试试「悬疑」「纪录片」「都市」等其他描述。</p>
+    </div>
+  </section>
+
+  <section id="analysis" class="band" aria-labelledby="ana-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2 id="ana-title">88影視的观影解析视角</h2>
+        <p>除了资源本身，88影視更关注「怎么看」——画质规格、更新节奏、叙事门槛与观看场景，都会影响一次在线观影体验。以下四点是我们在整理高清影视资源时反复核对的标准。</p>
+      </div>
+      <div class="analysis">
+        <article>
+          <h3>画质与压缩比</h3>
+          <p>同一部电影，码率差异足以改变暗部层次。88影視在标注资源时会把分辨率与码率区间一并写清，避免只写「高清」这类模糊表述。夜间场景较多的悬疑与科幻片，建议优先选择高码率版本。</p>
+        </article>
+        <article>
+          <h3>更新节奏与追更成本</h3>
+          <p>长剧集的总集数与更新频率直接决定追更成本。88影視按周更、双更、完结一次性放出三类整理剧集，观众可以据此安排通勤时段的观看计划，不必反复确认更新消息。</p>
+        </article>
+        <article>
+          <h3>叙事门槛与陪伴字幕</h3>
+          <p>非线性叙事作品往往需要字幕辅助理解时间线。88影視对这类片目会注明时间线结构与字幕语言选项，帮助首次接触的观众降低理解成本，也让二刷更有收获。</p>
+        </article>
+        <article>
+          <h3>设备与声音适配</h3>
+          <p>手机、平板与大屏电视的音画体验差别明显。88影視在解析中区分「移动端友好」与「大屏优先」两类内容，纪录片与动作片的环绕声优势，在大屏环境下才真正显现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="sch-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="sch-title">一日观影时段推荐</h2>
+        <p>把内容放到合适的时间看，体验会完全不同。88影視根据内容时长与情绪强度，给出一天内的四个推荐时段，供在线影视爱好者灵活选用。</p>
+      </div>
+      <div class="schedule">
+        <div class="slot">
+          <time datetime="07:30">07:30 · 通勤</time>
+          <h3>轻综艺与短片</h3>
+          <p>单集二十至三十五分钟，节奏明快、无需连续记忆，适合地铁与公交场景。</p>
+        </div>
+        <div class="slot">
+          <time datetime="13:00">13:00 · 午休</time>
+          <h3>单元剧与短剧集</h3>
+          <p>每集独立成篇，随时可停可续，不会因为中断而丢失剧情线索。</p>
+        </div>
+        <div class="slot">
+          <time datetime="20:00">20:00 · 晚间</time>
+          <h3>院线电影与大制作</h3>
+          <p>时长两小时左右，画面与声音表现最佳，推荐使用大屏设备观看。</p>
+        </div>
+        <div class="slot">
+          <time datetime="23:00">23:00 · 深夜</time>
+          <h3>纪录片与人文影像</h3>
+          <p>低刺激、慢节奏，适合睡前放松，也便于之后反复回看细节点。</p>
+        </div>
+      </div>
+
+      <div class="meter-list" style="margin-top:2rem;">
+        <div class="meter">
+          <div class="meter-row"><span>悬疑与犯罪题材关注度</span><strong>86%</strong></div>
+          <div class="bar"><i style="width:86%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-row"><span>4K 及以上画质需求占比</span><strong>72%</strong></div>
+          <div class="bar"><i style="width:72%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-row"><span>移动端观看时长占比</span><strong>64%</strong></div>
+          <div class="bar"><i style="width:64%"></i></div>
+        </div>
+        <div class="meter">
+          <div class="meter-row"><span>完结剧集一次性观看比例</span><strong>58%</strong></div>
+          <div class="bar"><i style="width:58%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 88影視 的常见问题</h2>
+        <p>我们整理了观众最常询问的四个问题，涉及资源标注、筛选方式、收藏同步与内容更新，帮助首次使用 88影視 的用户快速上手。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>88影視 标注的「4K HDR」具体指什么？</summary>
+          <div class="answer">指片源在整理时确认具备 3840×2160 分辨率与高动态范围信息，暗部与高光层次更完整。若设备不支持 HDR，播放端通常会降级为 SDR 输出，画面仍保持较高清晰度。</div>
+        </details>
+        <details>
+          <summary>如何快速找到自己想看的题材？</summary>
+          <div class="answer">可以使用页面上方的搜索框输入片名或题材关键词，也可以点击「电影、剧集、纪录片、综艺」标签进行筛选。搜索与标签会同时生效，结果实时刷新。</div>
+        </details>
+        <details>
+          <summary>收藏与点赞状态会保留吗？</summary>
+          <div class="answer">在本页浏览期间，点赞数与收藏状态会即时刷新并保持可见反馈；刷新页面后状态会重置，方便你重新整理自己的本周片单。</div>
+        </details>
+        <details>
+          <summary>片目更新频率是怎样的？</summary>
+          <div class="answer">88影視 每周核对一次热门片的更新情况，并在片单页标注周更、双更或完结状态；遇到改档或延播，也会同步调整标签说明。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="join-title">把你的观影笔记交给 88影視</h2>
+          <p>如果你也习惯在看完一部作品后写几句解析，欢迎通过投稿入口分享你的视角。88影視 会挑选有价值的观影笔记，整理进资源解析栏目，让更多在线影视观众少走弯路。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给影友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>88影視</h3>
+        <p style="font-size:.9rem;">88影視 是一个专注高清影视资源解析与在线观影指南的内容品牌，持续整理电影、剧集、纪录片与综艺的片单信息与观看建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#resources">本周资源盘点</a></li>
+          <li><a href="#analysis">观影解析视角</a></li>
+          <li><a href="#schedule">观影时段推荐</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>片目信息每周核对更新</li>
+          <li>画质规格均按实拍源标注</li>
+          <li>观影笔记经人工筛选</li>
+          <li>页面内容仅供观影参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 88影視 · 在线影视观看指南</span>
+      <span>更新日期：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navList.classList.contains('open')){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var keyOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('is-on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeBtn.firstElementChild.textContent = on ? '♥' : '♡';
+      numEl.textContent = on ? (num + 1) : Math.max(0, num - 1);
+      if(on){ showToast('已点赞，感谢你的推荐'); }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var txtEl = favBtn.querySelector('.fav-txt');
+      var favOn = favBtn.classList.toggle('is-on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.firstElementChild.textContent = favOn ? '★' : '☆';
+      txtEl.textContent = favOn ? '已收藏' : '收藏';
+      if(favOn){ showToast('已加入收藏片单'); }
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({
+        title: '88影視 · 在线影视观看指南',
+        text: '这是一份整理好的高清影视资源解析，分享给你。',
+        url: url
+      }).catch(function(){});
+    }else{
+      showToast('可复制上方链接，直接分享给影友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 480);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>
